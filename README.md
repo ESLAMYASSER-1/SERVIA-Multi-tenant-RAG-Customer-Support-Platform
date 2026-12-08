@@ -50,7 +50,7 @@ flowchart LR
 - Multi-modal input — text or real-time audio over WebSocket
 - Automated data ingestion directly from a configured Google Sheet
 - Multi-language prompt templating for system prompts and responses
-- Scalable LLM serving via vLLM
+- LLM serving through vLLM's OpenAI-compatible API
 
 ## Tech Stack
 
