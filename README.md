@@ -1,4 +1,4 @@
-# SERVIA — Enterprise AI Customer Experience Platform
+# SERVIA: Multi-tenant RAG Customer-Support Platform
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571)
