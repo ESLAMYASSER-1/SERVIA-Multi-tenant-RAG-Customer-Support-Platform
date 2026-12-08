@@ -19,9 +19,9 @@ pip install "cryptography<42"
 #export HF_HOME=~/cache
 
 echo "Initializing MongoDB..."
-docker exec -i csab-mongo-1 mongosh -u admin -p admin123 <<EOF
-use CSAB_DB
-db.ADMIN.insertOne({Role: "admin", Name: "eslam", Password: "eslam"})
+docker exec -i <Mongo_DB_Name> mongosh -u admin -p admin123 <<EOF
+use <DB_Name>
+db.ADMIN.insertOne({Role: "admin", Name: "<Name>", Password: "<Password>"})
 EOF
 
 echo "Starting FastAPI app..."
