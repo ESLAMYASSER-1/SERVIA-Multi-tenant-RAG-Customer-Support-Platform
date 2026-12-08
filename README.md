@@ -91,7 +91,7 @@ Set `HF_TOKEN` and `MODEL_NAME` in `docker/.env`, and your database/embedding se
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 cd docker && docker compose up --build -d && cd ..
-chmod +x run_csab.sh && ./run_csab.sh
+chmod +x run.sh && ./run.sh
 ```
 
 The API is now live at `http://localhost:5000`.
@@ -120,7 +120,7 @@ servia/
 ├── src/             # Application source
 ├── .env.example
 ├── requirements.txt
-└── run_csab.sh
+└── run.sh
 ```
 
 ## Roadmap
